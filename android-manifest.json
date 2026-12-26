@@ -1,10 +1,10 @@
 {
-  "web": "3.2.30",
-  "webBundleUrl": "https://raw.githubusercontent.com/thracian141/speakup-releases/main/bundles/web-bundle-3.2.30.zip",
+  "web": "3.2.31",
+  "webBundleUrl": "https://raw.githubusercontent.com/thracian141/speakup-releases/main/bundles/web-bundle-3.2.31.zip",
   "webBundleSizeMB": 5,
   "minNativeVersion": "1.3.5",
   "nativeVersion": "3.2.30",
-  "apkUrl": "https://github.com/thracian141/speakup-releases/releases/download/v3.2.30/SpeakUp-3.2.30.apk",
-  "apkSha256": "8723952750a39f88ccd755cb58c6ffb0d68bc3f9afcb41c7ac42c58a38ce3f0f",
-  "apkBytes": 14821860
+  "apkUrl": "https://github.com/thracian141/speakup-releases/releases/download/v3.2.31/SpeakUp-3.2.31.apk",
+  "apkSha256": "94a20019ebb68c42101cc43a7fa1c72180d37b9dce43beb7272992ac8573f918",
+  "apkBytes": 14854274
 }
